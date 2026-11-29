@@ -1,4 +1,4 @@
-# LOTUS ORDERS v1.9
+# LOTUS ORDERS v2.0
 
 A shared weekly order list for Raj, his brother and the manager. There are no accounts and no app store, and it costs $0 to run.
 
@@ -16,7 +16,9 @@ A shared weekly order list for Raj, his brother and the manager. There are no ac
 | **History** | Past weeks (who sent, who finished, what was out) and **Usage** per item over the last 8 weeks. |
 | **Owner PIN** (⚙︎ Settings) | When set, Edit List, Rebuild, Undo and list restore/reset need the PIN. Forgot it? In Supabase → SQL Editor run `select public.lotus_reset_pin('your-store-code');` |
 | **Use last order** | Fills in last week's quantities so you only adjust them. |
-| **Edit List** | Add, rename, remove, reorder and re-categorize products. Changes reach every phone. |
+| **+ Add item** (bottom of each category) | Adds a product right there. |
+| **Swipe an item left** | Rename or Delete. |
+| **Edit List** | Bigger changes: reorder, move between categories, add/rename categories. Changes reach every phone. |
 
 **Alerts (banners at the top of the app):**
 - 🛒 **Order ready**: someone tapped Send Order.
